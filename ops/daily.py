@@ -199,8 +199,16 @@ def main():
     if "--force" not in args and os.path.exists(P("state", "runs.jsonl")):
         last = open(P("state", "runs.jsonl"), encoding="utf-8").read().strip().splitlines()
         if last and json.loads(last[-1])["at"][:10] == NOW.date().isoformat():
-            print("already ran today (UTC): no release/checks; site + feeds rebuilt from current config.")
-            build(load("data/pins.json", {}), load("state/books_status.json", {}), load("state/released.json", {}))
+            print("already ran today (UTC): no daily release/checks; early releases applied, site + feeds rebuilt.")
+            cat, st, rel = load("data/pins.json", {}), load("state/books_status.json", {}), load("state/released.json", {})
+            cfg = load("state/config.json", {})
+            for pid in cfg.get("release_now", []):
+                p = next((x for x in cat["pins"] if x["id"] == pid), None)
+                if p and pid not in rel and st.get(p["book"], {}).get("live"):
+                    rel[pid] = {"date": NOW.date().isoformat(), "at": NOW.isoformat(timespec="seconds"), "early": True}
+                    print("early release", pid)
+            save("state/released.json", rel)
+            build(cat, st, rel)
             return
     cat = load("data/pins.json", {})
     cfg = load("state/config.json", {"daily": 4, "priority": ["xmas"]})
@@ -216,6 +224,11 @@ def main():
         for slug, b in cat["books"].items():
             checks[slug] = amazon_check(slug, b, st)
     picked = release(cat, st, cfg, released)
+    for pid in cfg.get("release_now", []):  # owner/Claude-approved early release of a specific pin (book page verified)
+        p = next((x for x in cat["pins"] if x["id"] == pid), None)
+        if p and pid not in released and (st.get(p["book"], {}).get("live") or cat["books"][p["book"]].get("asin")):
+            released[pid] = {"date": NOW.date().isoformat(), "at": NOW.isoformat(timespec="seconds"), "early": True}
+            picked.append(p)
     build(cat, st, released)
     pin = pinterest_count() if net else {}
     save("state/books_status.json", st)
