@@ -1,0 +1,328 @@
+{
+ "books": {
+  "trucks": {
+   "title": "Big Trucks & Diggers",
+   "ages": "3-6",
+   "count": 45,
+   "asin": "B0HVPPMZS8",
+   "isbn": "9798148473459",
+   "board": "Truck & Construction Coloring Pages"
+  },
+  "dinos": {
+   "title": "Dinosaur Friends",
+   "ages": "3-6",
+   "count": 45,
+   "asin": "B0HVPSNC5Z",
+   "isbn": "9798149469338",
+   "board": "Dinosaur Coloring Pages for Kids"
+  },
+  "horses": {
+   "title": "Horse Meadow",
+   "ages": "8-12",
+   "count": 45,
+   "asin": null,
+   "isbn": "9798149471379",
+   "board": "Horse Coloring Pages"
+  },
+  "xmas": {
+   "title": "Santa's Secret Christmas Adventure",
+   "ages": "4-8",
+   "count": 33,
+   "asin": null,
+   "isbn": "9798152662207",
+   "board": "Christmas Coloring Pages for Kids"
+  }
+ },
+ "pins": [
+  {
+   "id": "t-print-excavator",
+   "book": "trucks",
+   "kind": "printable",
+   "title": "Free Excavator Coloring Page for Toddlers (Printable)",
+   "description": "Free printable excavator coloring page with thick, bold lines for little hands ages 3-6. Find Pip the squirrel hiding on the page! From Big Trucks & Diggers, a 45-page truck coloring book with one picture per sheet.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-print-excavator.png",
+   "printable": "printables/t-print-excavator.pdf"
+  },
+  {
+   "id": "t-findpip-dump",
+   "book": "trucks",
+   "kind": "findpip",
+   "title": "Find the Hidden Squirrel: Dump Truck Coloring Page",
+   "description": "A coloring page and a find-it game in one: Pip the squirrel hides on every page of Big Trucks & Diggers. Can your preschooler find him on the dump truck? Free printable on our site.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-findpip-dump.png",
+   "printable": "printables/t-findpip-dump.pdf"
+  },
+  {
+   "id": "t-before-monster",
+   "book": "trucks",
+   "kind": "beforeafter",
+   "title": "Monster Truck Coloring Page: Before & After",
+   "description": "Big shapes and bold outlines so kids 3-6 stay inside the lines and feel proud. Example colors shown. Monster truck page from Big Trucks & Diggers by Mapleknot.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-before-monster.png",
+   "printable": null
+  },
+  {
+   "id": "t-inside",
+   "book": "trucks",
+   "kind": "inside",
+   "title": "Truck Coloring Book for Kids 3-6: Look Inside",
+   "description": "45 trucks, diggers and machines, one picture per sheet with a blank back so markers don't bleed through. Every vehicle is named under its picture. Paperback, 8.5x11.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-inside.png",
+   "printable": null
+  },
+  {
+   "id": "t-gift",
+   "book": "trucks",
+   "kind": "gift",
+   "title": "Stocking Stuffer for Truck-Loving Kids (Ages 3-6)",
+   "description": "A screen-free gift for little truck fans: 45 big, easy trucks and diggers to color, with Pip the squirrel hiding on every page. No year printed, so it works for birthdays too.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-gift.png",
+   "printable": null
+  },
+  {
+   "id": "t-activity",
+   "book": "trucks",
+   "kind": "activity",
+   "title": "5 Screen-Free Games With One Fire Truck Coloring Page",
+   "description": "Turn one coloring page into 20 minutes of quiet play: color, find the hidden squirrel, count, name and tell a story. Free fire truck printable for kids 3-6.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-activity.png",
+   "printable": "printables/t-activity.pdf"
+  },
+  {
+   "id": "t-names",
+   "book": "trucks",
+   "kind": "names",
+   "title": "Construction Vehicle Names for Kids: 9 Machines to Color",
+   "description": "Excavator, bulldozer, crane, mixer, roller, backhoe... learn the names while coloring. Every vehicle in Big Trucks & Diggers has its name printed under the picture.",
+   "board": "Truck & Construction Coloring Pages",
+   "image": "pins/t-names.png",
+   "printable": null
+  },
+  {
+   "id": "d-print-trex",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free T. rex Coloring Page for Kids 3-6 (Printable)",
+   "description": "A friendly, not-scary T. rex with thick lines and big spaces to color. Free printable, plus find Pip the squirrel hiding on the page. From Dinosaur Friends by Mapleknot.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-trex.png",
+   "printable": "printables/d-print-trex.pdf"
+  },
+  {
+   "id": "d-findpip-stego",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Hidden Picture Dinosaur Coloring Page: Find Pip!",
+   "description": "Pip the squirrel hides on every page of Dinosaur Friends. Can your little dino fan spot him next to the Stegosaurus? A coloring page and a seek-and-find in one.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-stego.png",
+   "printable": "printables/d-findpip-stego.pdf"
+  },
+  {
+   "id": "d-before-egg",
+   "book": "dinos",
+   "kind": "beforeafter",
+   "title": "Baby Dinosaur Egg Coloring Page: Before & After",
+   "description": "Bold, simple outlines that preschoolers can color well. Example colors shown. Page from Dinosaur Friends, 45 happy dinosaurs, one per sheet.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-before-egg.png",
+   "printable": null
+  },
+  {
+   "id": "d-inside",
+   "book": "dinos",
+   "kind": "inside",
+   "title": "Dinosaur Coloring Book for Kids 3-6: Look Inside",
+   "description": "45 friendly dinosaurs with their names printed under each picture: T. rex, Triceratops, Stegosaurus, Pteranodon and more. One page per sheet, blank backs, 8.5x11.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-inside.png",
+   "printable": null
+  },
+  {
+   "id": "d-gift",
+   "book": "dinos",
+   "kind": "gift",
+   "title": "Dinosaur Gift for Kids 3-6: Screen-Free Coloring Book",
+   "description": "Friendly dinosaurs (no scary teeth), thick lines, a hidden squirrel on every page. A screen-free stocking stuffer or birthday gift for dino lovers.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-gift.png",
+   "printable": null
+  },
+  {
+   "id": "d-activity",
+   "book": "dinos",
+   "kind": "activity",
+   "title": "Dinosaur Activity for Preschoolers: 5 Games, 1 Page",
+   "description": "Quiet-time idea: color, find the hidden squirrel, stomp, spot and storytell, all with one free T. rex coloring page. Great for ages 3-6.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-activity.png",
+   "printable": "printables/d-activity.pdf"
+  },
+  {
+   "id": "d-names",
+   "book": "dinos",
+   "kind": "names",
+   "title": "Dinosaur Names for Kids: 9 Dinosaurs to Color",
+   "description": "From T. rex to Parasaurolophus: learn dinosaur names while coloring. Every dinosaur in Dinosaur Friends has its name printed under the picture.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-names.png",
+   "printable": null
+  },
+  {
+   "id": "h-print-arabian",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Arabian Horse Coloring Page (Printable, Ages 8-12)",
+   "description": "A beautiful Arabian horse to color, with clean lines and no tiny fiddly spaces. Free printable from Horse Meadow, 45 horses and ponies for kids 8-12.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-arabian.png",
+   "printable": "printables/h-print-arabian.pdf"
+  },
+  {
+   "id": "h-findpip",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Horse Coloring Page With a Hidden Squirrel",
+   "description": "Pip the squirrel hides on every page of Horse Meadow. Can you find him by the Appaloosa? A coloring page and a seek-and-find for horse lovers 8-12.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip.png",
+   "printable": "printables/h-findpip.pdf"
+  },
+  {
+   "id": "h-before",
+   "book": "horses",
+   "kind": "beforeafter",
+   "title": "Horse Coloring Page: Before & After",
+   "description": "Relaxing horse coloring with real horse shapes and clean lines. Example colors shown. From Horse Meadow by Mapleknot.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-before.png",
+   "printable": null
+  },
+  {
+   "id": "h-inside",
+   "book": "horses",
+   "kind": "inside",
+   "title": "Horse Coloring Book for Girls 8-12: Look Inside",
+   "description": "45 horses, ponies and foals: Arabians, Mustangs, show jumping, barn life and more. One picture per sheet, the breed printed under each picture.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-inside.png",
+   "printable": null
+  },
+  {
+   "id": "h-gift",
+   "book": "horses",
+   "kind": "gift",
+   "title": "Gift for Horse-Loving Girls 8-12: Horse Coloring Book",
+   "description": "A relaxing, screen-free gift for horse lovers: 45 horses and ponies with clean lines and a hidden squirrel on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-gift.png",
+   "printable": null
+  },
+  {
+   "id": "x-print-workshop",
+   "book": "xmas",
+   "kind": "printable",
+   "title": "Free Santa's Workshop Coloring Page for Kids 4-8",
+   "description": "A free printable from Santa's Secret Christmas Adventure: the toy workshop, with Pip the squirrel hiding somewhere. Big, bold lines for ages 4-8.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-print-workshop.png",
+   "printable": "printables/x-print-workshop.pdf"
+  },
+  {
+   "id": "x-findpip-snowman",
+   "book": "xmas",
+   "kind": "findpip",
+   "title": "Christmas Hidden Picture Coloring Page: Find Pip",
+   "description": "Pip, Santa's secret helper, hides on every page of Santa's Secret Christmas Adventure. Can your child find him by the snowman? Free printable.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-findpip-snowman.png",
+   "printable": "printables/x-findpip-snowman.pdf"
+  },
+  {
+   "id": "x-story",
+   "book": "xmas",
+   "kind": "inside",
+   "title": "Christmas Coloring Book With a Story: 33 Stops",
+   "description": "Not 50 random pictures: one story in 33 stops, from Santa's post office to Christmas morning. Color each stop, solve 3 mazes, write to Santa, earn a helper certificate. Ages 4-8.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-story.png",
+   "printable": null
+  },
+  {
+   "id": "x-letter",
+   "book": "xmas",
+   "kind": "custom",
+   "title": "Free Letter to Santa Printable for Kids",
+   "description": "A free letter-to-Santa page kids can write and color, from Santa's Secret Christmas Adventure by Mapleknot. Print it tonight for Christmas Eve.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-letter.png",
+   "printable": "printables/x-letter.pdf"
+  },
+  {
+   "id": "x-before",
+   "book": "xmas",
+   "kind": "beforeafter",
+   "title": "Reindeer Coloring Page: Before & After",
+   "description": "Bold outlines and big spaces so kids 4-8 can color a proud Christmas picture. Example colors shown. From Santa's Secret Christmas Adventure.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-before.png",
+   "printable": null
+  },
+  {
+   "id": "x-gift",
+   "book": "xmas",
+   "kind": "gift",
+   "title": "Christmas Eve Box Idea: Story Coloring Book for Kids",
+   "description": "A Christmas Eve box filler that keeps kids busy: color Santa's journey in 33 stops, find the hidden squirrel, solve mazes and earn a North Pole Helper Certificate.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-gift.png",
+   "printable": null
+  },
+  {
+   "id": "x-activity",
+   "book": "xmas",
+   "kind": "activity",
+   "title": "Christmas Activity for Kids: 5 Games With One Page",
+   "description": "One free Christmas cookie coloring page, five screen-free games: color, find the hidden squirrel, count, bake and leave a cookie for Santa.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-activity.png",
+   "printable": "printables/x-activity.pdf"
+  },
+  {
+   "id": "x-maze",
+   "book": "xmas",
+   "kind": "custom",
+   "title": "Free Christmas Maze for Kids 4-8 (Printable)",
+   "description": "A free printable Christmas maze from Santa's Secret Christmas Adventure, with answers in the book. A quick screen-free activity for holiday break.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-maze.png",
+   "printable": "printables/x-maze.pdf"
+  },
+  {
+   "id": "x-names",
+   "book": "xmas",
+   "kind": "names",
+   "title": "Santa's Journey Coloring Pages: 33 Story Stops",
+   "description": "From the North Pole village to Christmas morning: kids color Santa's whole Christmas Eve, one stop at a time, and check off a star on the journey map.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-names.png",
+   "printable": null
+  },
+  {
+   "id": "x-advent",
+   "book": "xmas",
+   "kind": "activity",
+   "title": "Christmas Countdown Activity: Color One Stop a Day",
+   "description": "Use Santa's Secret Christmas Adventure as a countdown: color one stop of the story each day, find Pip, and earn the North Pole Helper Certificate at the end.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-advent.png",
+   "printable": "printables/x-advent.pdf"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+name: mapleknot-daily
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 13:17 UTC daily (08:17 ET)
+  workflow_dispatch: {}
+  push:
+    branches: [gh-pages]
+    paths: ["ops/**", "data/**", ".github/workflows/**", "state/config.json", "state/FAIL_TEST"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: mapleknot-daily     # never two runs at once (no double release)
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Daily cycle (Amazon check, release pins, build site + RSS, report)
+        run: python ops/daily.py
+      - name: Commit state + site (retry on race)
+        run: |
+          git config user.name "mapleknot-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "daily: run ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done; exit 1
+      - name: Post report to the "Daily report" issue (GitHub emails the owner)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          n=$(gh issue list --label daily-report --state open --json number -q '.[0].number')
+          if [ -z "$n" ]; then gh label create daily-report -c FFD648 || true; gh issue create -t "Mapleknot daily report" -l daily-report -F report.md; else gh issue comment "$n" -F report.md; fi
+      - name: Failure alert
+        if: failure()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh issue create -t "Mapleknot daily run FAILED ${GITHUB_RUN_ID}" -b "Run https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID} failed. State is unchanged (writes are atomic, release happens only on success). The next scheduled run retries automatically." -l run-failed || gh issue create -t "Mapleknot daily run FAILED ${GITHUB_RUN_ID}" -b "see Actions"
