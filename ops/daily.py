@@ -169,8 +169,12 @@ def build(cat, st, released):
             "hiding on every page. Print a free page tonight, or get the whole book.</p>" + shelf + f'<div class="grid">{cards}</div>')
     open(P("index.html"), "w", encoding="utf-8").write(page("Mapleknot free coloring pages", "Free printable coloring pages and screen-free activities for kids from Mapleknot.", body, None, ""))
     # one RSS feed per board (Pinterest maps each feed to one board)
-    for s, b in books.items():
-        items = sorted([p for p in rel if p["book"] == s], key=lambda p: released[p["id"]]["at"])
+    feeds = {}
+    for s_, b_ in books.items():
+        feeds.setdefault(b_.get("feed", s_), []).append(s_)
+    for s, members in feeds.items():
+        b = books.get(s, books[members[0]])
+        items = sorted([p for p in rel if p["book"] in members], key=lambda p: released[p["id"]]["at"])
         x = []
         for p in items:
             when = dt.datetime.fromisoformat(released[p["id"]]["at"]).strftime("%a, %d %b %Y %H:%M:%S +0000")
@@ -191,11 +195,99 @@ def pinterest_count():
     return {"http": code, "items": body.count("<item>") if code == 200 else None}
 
 
+PNG_SIG = bytes([137, 80, 78, 71, 13, 10, 26, 10])
+DROP = "https://raw.githubusercontent.com/epicpartyman100-svg/AmazonKDP/main/"
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,40}$")
+ASIN_RE = re.compile(r"^B0[A-Z0-9]{8}$")
+
+
+def get_bytes(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "mapleknot-site"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def ingest_drop(log):
+    """Pull new pins / books / config from the cloud director's public drop (epicpartyman100-svg/AmazonKDP).
+    Everything is validated; anything invalid is skipped and logged, never half-applied."""
+    try:
+        man = json.loads(get_bytes(DROP + "drop/manifest.json"))
+    except Exception as e:
+        log.append(f"drop: manifest unavailable ({getattr(e, 'code', e)})")
+        return
+    cat = load("data/pins.json", {})
+    cfg = load("state/config.json", {})
+    seen = load("state/drops.json", {})
+    changed = False
+    for slug, b in (man.get("books") or {}).items():
+        need = {"title", "ages", "count", "isbn", "board"}
+        if ID_RE.match(slug) and need <= set(b) and slug not in cat["books"]:
+            if b.get("feed") and b["feed"] not in cat["books"]:
+                log.append(f"drop: book {slug} skipped (unknown feed {b['feed']})"); continue
+            cat["books"][slug] = {k: b[k] for k in ("title", "ages", "count", "isbn", "board", "feed", "asin") if k in b}
+            log.append(f"drop: new book {slug}"); changed = True
+    have = {p["id"] for p in cat["pins"]}
+    for it in man.get("pins") or []:
+        pid = it.get("id", "")
+        if pid in have or pid in seen:
+            continue
+        why = None
+        if not ID_RE.match(pid) or it.get("book") not in cat["books"]:
+            why = "bad id/book"
+        elif not (0 < len(it.get("title", "")) <= 100 and 0 < len(it.get("description", "")) <= 500):
+            why = "title/description length"
+        if not why:
+            try:
+                png = get_bytes(DROP + it["image"])
+                w, h = int.from_bytes(png[16:20], "big"), int.from_bytes(png[20:24], "big")
+                if png[:8] != PNG_SIG or (w, h) != (1000, 1500) or len(png) > 6_000_000:
+                    why = f"image not a 1000x1500 PNG ({w}x{h})"
+                pdf = get_bytes(DROP + it["printable"]) if it.get("printable") else None
+                if pdf is not None and (pdf[:4] != b"%PDF" or len(pdf) > 8_000_000):
+                    why = "printable not a PDF"
+            except Exception as e:
+                why = f"download failed {getattr(e, 'code', e)}"
+        if why:
+            seen[pid] = {"at": NOW.isoformat(timespec="seconds"), "rejected": why}
+            log.append(f"drop: pin {pid} rejected: {why}"); continue
+        open(P("pins", pid + ".png"), "wb").write(png)
+        rec = {k: it[k] for k in ("id", "book", "kind", "title", "description")}
+        rec["kind"] = rec.get("kind") or "extra"
+        rec["board"] = cat["books"][it["book"]]["board"]
+        rec["image"] = f"pins/{pid}.png"
+        rec["printable"] = None
+        if pdf is not None:
+            open(P("printables", pid + ".pdf"), "wb").write(pdf)
+            rec["printable"] = f"printables/{pid}.pdf"
+        cat["pins"].append(rec); have.add(pid)
+        seen[pid] = {"at": NOW.isoformat(timespec="seconds"), "added": True}
+        log.append(f"drop: pin {pid} added"); changed = True
+    c = man.get("config") or {}
+    for slug, asin in (c.get("verified_live") or {}).items():
+        if slug in cat["books"] and ASIN_RE.match(str(asin)) and cfg.get("verified_live", {}).get(slug) != asin:
+            cfg.setdefault("verified_live", {})[slug] = asin; log.append(f"drop: {slug} verified_live {asin}"); changed = True
+    for slug, when in (c.get("release_after") or {}).items():
+        if slug in cat["books"] and re.match(r"^\d{4}-\d\d-\d\d(T\d\d:\d\d)?$", str(when)) and cfg.get("release_after", {}).get(slug) != when:
+            cfg.setdefault("release_after", {})[slug] = when; log.append(f"drop: {slug} release_after {when}"); changed = True
+    if isinstance(c.get("daily"), int) and 1 <= c["daily"] <= 6 and c["daily"] != cfg.get("daily"):
+        cfg["daily"] = c["daily"]; log.append(f"drop: daily {c['daily']}"); changed = True
+    if isinstance(c.get("priority"), list) and all(x in cat["books"] for x in c["priority"]) and c["priority"] != cfg.get("priority"):
+        cfg["priority"] = c["priority"]; log.append(f"drop: priority {c['priority']}"); changed = True
+    if changed:
+        save("data/pins.json", cat); save("state/config.json", cfg)
+    save("state/drops.json", seen)
+
+
 def main():
     args = sys.argv[1:]
     net = "--no-network" not in args
     if os.path.exists(P("state", "FAIL_TEST")):  # failure-recovery test hook: fail BEFORE touching state
         raise SystemExit("FAIL_TEST present: deliberate failure, state untouched")
+    drop_log = []
+    if net:
+        ingest_drop(drop_log)
+        for line in drop_log:
+            print(line)
     if "--force" not in args and os.path.exists(P("state", "runs.jsonl")):
         last = open(P("state", "runs.jsonl"), encoding="utf-8").read().strip().splitlines()
         if last and json.loads(last[-1])["at"][:10] == NOW.date().isoformat():
