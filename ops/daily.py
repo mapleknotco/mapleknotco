@@ -199,7 +199,8 @@ def main():
     if "--force" not in args and os.path.exists(P("state", "runs.jsonl")):
         last = open(P("state", "runs.jsonl"), encoding="utf-8").read().strip().splitlines()
         if last and json.loads(last[-1])["at"][:10] == NOW.date().isoformat():
-            print("already ran today (UTC); nothing to do. Use --force to run again.")
+            print("already ran today (UTC): no release/checks; site + feeds rebuilt from current config.")
+            build(load("data/pins.json", {}), load("state/books_status.json", {}), load("state/released.json", {}))
             return
     cat = load("data/pins.json", {})
     cfg = load("state/config.json", {"daily": 4, "priority": ["xmas"]})
