@@ -2,6 +2,7 @@ name: mapleknot-daily
 on:
   schedule:
     - cron: "17 13 * * *"   # 13:17 UTC daily (08:17 ET)
+    - cron: "47 19 * * *"   # backup; once-per-UTC-day guard makes it a no-op if 13:17 ran
   workflow_dispatch: {}
   push:
     branches: [gh-pages]
