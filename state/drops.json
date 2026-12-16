@@ -26,5 +26,29 @@
  "x-findpip-sled": {
   "at": "2026-12-15T14:59:26+00:00",
   "added": true
+ },
+ "d-print-mammoth": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
+ },
+ "d-findpip-mom": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
+ },
+ "h-print-palomino": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
+ },
+ "h-findpip-stable": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
+ },
+ "x-print-bakery": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
+ },
+ "x-findpip-skating": {
+  "at": "2026-12-16T20:17:57+00:00",
+  "added": true
  }
 }
