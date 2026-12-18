@@ -453,6 +453,56 @@
    "board": "Christmas Coloring Pages for Kids",
    "image": "pins/x-findpip-skating.png",
    "printable": "printables/x-findpip-skating.pdf"
+  },
+  {
+   "id": "d-print-stego",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Stegosaurus Coloring Page for Kids",
+   "description": "A free printable stegosaurus page with bold lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-stego.png",
+   "printable": "printables/d-print-stego.pdf"
+  },
+  {
+   "id": "d-findpip-trex",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Friendly T. rex Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the T. rex page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-trex.png",
+   "printable": "printables/d-findpip-trex.pdf"
+  },
+  {
+   "id": "h-findpip-beach",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Horse Beach Ride Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the beach ride before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-beach.png",
+   "printable": "printables/h-findpip-beach.pdf"
+  },
+  {
+   "id": "x-print-snowman",
+   "book": "xmas",
+   "kind": "printable",
+   "title": "Free Christmas Snowman Coloring Page for Kids",
+   "description": "A free printable Christmas snowman page with bold lines for little hands. From Santa's Secret Christmas Adventure by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-print-snowman.png",
+   "printable": "printables/x-print-snowman.pdf"
+  },
+  {
+   "id": "x-findpip-polarbear",
+   "book": "xmas",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Christmas Polar Bear Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Santa's Secret Christmas Adventure by Mapleknot. Can your little one spot Pip on the polar bear page before coloring?",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-findpip-polarbear.png",
+   "printable": "printables/x-findpip-polarbear.pdf"
   }
  ]
 }
