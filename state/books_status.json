@@ -4,7 +4,7 @@
   "live": true,
   "live_since": "2026-12-15",
   "last_dp": {
-   "at": "2026-12-18T13:59:43+00:00",
+   "at": "2026-12-19T13:47:20+00:00",
    "http": 200,
    "verified": null,
    "blocked": "amazon_bot_check"
@@ -15,24 +15,27 @@
   "live": true,
   "live_since": "2026-12-15",
   "last_dp": {
-   "at": "2026-12-18T13:59:43+00:00",
-   "http": 503,
-   "verified": false
+   "at": "2026-12-19T13:47:20+00:00",
+   "http": 200,
+   "verified": null,
+   "blocked": "amazon_bot_check"
   }
  },
  "trucks": {
   "last_dp": {
-   "at": "2026-12-18T13:59:43+00:00",
-   "http": 503,
-   "verified": false
+   "at": "2026-12-19T13:47:20+00:00",
+   "http": 200,
+   "verified": null,
+   "blocked": "amazon_bot_check"
   },
   "asin": "B0HVPPMZS8"
  },
  "dinos": {
   "last_dp": {
-   "at": "2026-12-18T13:59:43+00:00",
-   "http": 503,
-   "verified": false
+   "at": "2026-12-19T13:47:20+00:00",
+   "http": 200,
+   "verified": null,
+   "blocked": "amazon_bot_check"
   },
   "asin": "B0HVPSNC5Z"
  }
