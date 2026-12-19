@@ -503,6 +503,66 @@
    "board": "Christmas Coloring Pages for Kids",
    "image": "pins/x-findpip-polarbear.png",
    "printable": "printables/x-findpip-polarbear.pdf"
+  },
+  {
+   "id": "d-print-bronto",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Brontosaurus Dinosaur Coloring Page for Kids",
+   "description": "A free printable brontosaurus dinosaur coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-bronto.png",
+   "printable": "printables/d-print-bronto.pdf"
+  },
+  {
+   "id": "d-findpip-ptero",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Dinosaur Pterodactyl Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the pterodactyl page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-ptero.png",
+   "printable": "printables/d-findpip-ptero.pdf"
+  },
+  {
+   "id": "h-print-appaloosa",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Appaloosa Horse Coloring Page for Kids",
+   "description": "A free printable appaloosa horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-appaloosa.png",
+   "printable": "printables/h-print-appaloosa.pdf"
+  },
+  {
+   "id": "h-findpip-mustang",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Horse Mustang Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the mustang page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-mustang.png",
+   "printable": "printables/h-findpip-mustang.pdf"
+  },
+  {
+   "id": "x-print-postoffice",
+   "book": "xmas",
+   "kind": "printable",
+   "title": "Free Christmas Post Office Coloring Page for Kids",
+   "description": "A free printable christmas post office coloring page with bold, easy lines for little hands. From Santa's Secret Christmas Adventure by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-print-postoffice.png",
+   "printable": "printables/x-print-postoffice.pdf"
+  },
+  {
+   "id": "x-findpip-workshop",
+   "book": "xmas",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Christmas Workshop Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Santa's Secret Christmas Adventure by Mapleknot. Can your little one spot Pip on the workshop page before coloring?",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-findpip-workshop.png",
+   "printable": "printables/x-findpip-workshop.pdf"
   }
  ]
 }
