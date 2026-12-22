@@ -118,5 +118,29 @@
  "x-findpip-flying": {
   "at": "2026-12-20T20:21:19+00:00",
   "added": true
+ },
+ "d-print-raptor": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
+ },
+ "d-findpip-diplo": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
+ },
+ "h-print-friesian": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
+ },
+ "h-findpip-ponyride": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
+ },
+ "x-print-teddy": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
+ },
+ "x-findpip-bigtree": {
+  "at": "2026-12-22T14:11:28+00:00",
+  "added": true
  }
 }
