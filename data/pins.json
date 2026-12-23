@@ -683,6 +683,66 @@
    "board": "Christmas Coloring Pages for Kids",
    "image": "pins/x-findpip-bigtree.png",
    "printable": "printables/x-findpip-bigtree.pdf"
+  },
+  {
+   "id": "d-print-para",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Parasaurolophus Coloring Page for Kids",
+   "description": "A free printable parasaurolophus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-para.png",
+   "printable": "printables/d-print-para.pdf"
+  },
+  {
+   "id": "d-findpip-egg",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Dino Egg Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the dino egg page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-egg.png",
+   "printable": "printables/d-findpip-egg.pdf"
+  },
+  {
+   "id": "h-print-haflinger",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Haflinger Horse Coloring Page for Kids",
+   "description": "A free printable haflinger horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-haflinger.png",
+   "printable": "printables/h-print-haflinger.pdf"
+  },
+  {
+   "id": "h-findpip-meadow",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Meadow Run Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the meadow run page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-meadow.png",
+   "printable": "printables/h-findpip-meadow.pdf"
+  },
+  {
+   "id": "x-print-ornaments",
+   "book": "xmas",
+   "kind": "printable",
+   "title": "Free Ornaments Christmas Coloring Page for Kids",
+   "description": "A free printable ornaments coloring page with bold, easy lines for little hands. From Santa's Secret Christmas Adventure by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-print-ornaments.png",
+   "printable": "printables/x-print-ornaments.pdf"
+  },
+  {
+   "id": "x-findpip-stockings",
+   "book": "xmas",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Stockings Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Santa's Secret Christmas Adventure by Mapleknot. Can your little one spot Pip on the stockings page before coloring?",
+   "board": "Christmas Coloring Pages for Kids",
+   "image": "pins/x-findpip-stockings.png",
+   "printable": "printables/x-findpip-stockings.pdf"
   }
  ]
 }
