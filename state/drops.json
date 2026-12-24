@@ -166,5 +166,29 @@
  "x-findpip-stockings": {
   "at": "2026-12-23T20:21:04+00:00",
   "added": true
+ },
+ "d-print-pachy": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
+ },
+ "d-findpip-swim": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
+ },
+ "h-print-thoroughbred": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
+ },
+ "h-findpip-dressage": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
+ },
+ "x-print-village": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
+ },
+ "x-findpip-candycane": {
+  "at": "2026-12-24T20:23:10+00:00",
+  "added": true
  }
 }
