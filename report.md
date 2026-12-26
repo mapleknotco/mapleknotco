@@ -1,4 +1,4 @@
-## Mapleknot daily report 2026-12-25
+## Mapleknot daily report 2026-12-26
 
 | Book | Amazon | ASIN | Sales signal (BSR) |
 |---|---|---|---|
@@ -7,7 +7,7 @@
 | Horse Meadow | live; Amazon bot check blocked today's automatic check | B0HW5Y3HQV | UNAVAILABLE (page not readable today) |
 | Santa's Secret Christmas Adventure | live; Amazon bot check blocked today's automatic check | B0HW6GRS3P | UNAVAILABLE (page not readable today) |
 
-Pins released today: x-print-teddy, d-findpip-ptero, h-findpip-beach, x-findpip-bigtree, d-print-ankylo · total released 56 · queue 21
+Pins released today: x-print-ornaments, d-findpip-spino, h-print-appaloosa, x-findpip-stockings, d-print-raptor · total released 61 · queue 18
 Pinterest profile RSS: 23 pins visible (HTTP 200). 0 means the RSS auto-publish is not connected yet.
 Impressions/saves/outbound clicks: need Pinterest analytics access (owner action in README).
 Revenue: KDP has no API; a first Best Sellers Rank above = first sale. Expenses: $0 (no ads, free hosting).

@@ -190,5 +190,29 @@
  "x-findpip-candycane": {
   "at": "2026-12-24T20:23:10+00:00",
   "added": true
+ },
+ "d-print-allo": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "rejected": "download failed 503"
+ },
+ "d-findpip-bracio": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "rejected": "download failed 503"
+ },
+ "d-print-dilo": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "added": true
+ },
+ "h-findpip-morgan": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "rejected": "download failed 503"
+ },
+ "h-print-icelandic": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "rejected": "download failed 503"
+ },
+ "h-findpip-lipizzaner": {
+  "at": "2026-12-26T13:51:29+00:00",
+  "added": true
  }
 }

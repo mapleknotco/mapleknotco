@@ -803,6 +803,26 @@
    "board": "Christmas Coloring Pages for Kids",
    "image": "pins/x-findpip-candycane.png",
    "printable": "printables/x-findpip-candycane.pdf"
+  },
+  {
+   "id": "d-print-dilo",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Dilophosaurus Coloring Page for Kids",
+   "description": "A free printable dilophosaurus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-dilo.png",
+   "printable": "printables/d-print-dilo.pdf"
+  },
+  {
+   "id": "h-findpip-lipizzaner",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Lipizzaner Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the lipizzaner page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-lipizzaner.png",
+   "printable": "printables/h-findpip-lipizzaner.pdf"
   }
  ]
 }
