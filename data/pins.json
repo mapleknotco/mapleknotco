@@ -823,6 +823,66 @@
    "board": "Horse Coloring Pages",
    "image": "pins/h-findpip-lipizzaner.png",
    "printable": "printables/h-findpip-lipizzaner.pdf"
+  },
+  {
+   "id": "d-findpip-styraco",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Styracosaurus Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the styracosaurus page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-styraco.png",
+   "printable": "printables/d-findpip-styraco.pdf"
+  },
+  {
+   "id": "d-print-carno",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Carnotaurus Coloring Page for Kids",
+   "description": "A free printable carnotaurus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-carno.png",
+   "printable": "printables/d-print-carno.pdf"
+  },
+  {
+   "id": "d-findpip-therizino",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Therizinosaurus Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the therizinosaurus page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-therizino.png",
+   "printable": "printables/d-findpip-therizino.pdf"
+  },
+  {
+   "id": "h-findpip-akhal",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Akhal-Teke Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the akhal-teke page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-akhal.png",
+   "printable": "printables/h-findpip-akhal.pdf"
+  },
+  {
+   "id": "h-print-fjord",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Fjord Horse Coloring Page for Kids",
+   "description": "A free printable fjord horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-fjord.png",
+   "printable": "printables/h-print-fjord.pdf"
+  },
+  {
+   "id": "h-print-tennessee",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Tennessee Walking Horse Coloring Page for Kids",
+   "description": "A free printable tennessee walking horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-tennessee.png",
+   "printable": "printables/h-print-tennessee.pdf"
   }
  ]
 }
