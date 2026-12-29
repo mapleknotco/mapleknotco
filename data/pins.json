@@ -883,6 +883,66 @@
    "board": "Horse Coloring Pages",
    "image": "pins/h-print-tennessee.png",
    "printable": "printables/h-print-tennessee.pdf"
+  },
+  {
+   "id": "d-print-mosa",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Mosasaurus Coloring Page for Kids",
+   "description": "A free printable Mosasaurus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-mosa.png",
+   "printable": "printables/d-print-mosa.pdf"
+  },
+  {
+   "id": "d-findpip-quetz",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Quetzalcoatlus Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the Quetzalcoatlus page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-quetz.png",
+   "printable": "printables/d-findpip-quetz.pdf"
+  },
+  {
+   "id": "d-print-archaeo",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Archaeopteryx Coloring Page for Kids",
+   "description": "A free printable Archaeopteryx coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-archaeo.png",
+   "printable": "printables/d-print-archaeo.pdf"
+  },
+  {
+   "id": "h-print-barrel",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Barrel Racing Horse Coloring Page for Kids",
+   "description": "A free printable barrel racing horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-barrel.png",
+   "printable": "printables/h-print-barrel.pdf"
+  },
+  {
+   "id": "h-findpip-sleeping",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Nap Time Horse Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the nap time page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-sleeping.png",
+   "printable": "printables/h-findpip-sleeping.pdf"
+  },
+  {
+   "id": "h-print-trail",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Trail Ride Horse Coloring Page for Kids",
+   "description": "A free printable trail ride horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-trail.png",
+   "printable": "printables/h-print-trail.pdf"
   }
  ]
 }
