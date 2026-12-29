@@ -943,6 +943,66 @@
    "board": "Horse Coloring Pages",
    "image": "pins/h-print-trail.png",
    "printable": "printables/h-print-trail.pdf"
+  },
+  {
+   "id": "d-print-iguan",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Iguanodon Coloring Page for Kids",
+   "description": "A free printable iguanodon coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-iguan.png",
+   "printable": "printables/d-print-iguan.pdf"
+  },
+  {
+   "id": "d-findpip-gallimimus",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Gallimimus Dino Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the gallimimus dino page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-gallimimus.png",
+   "printable": "printables/d-findpip-gallimimus.pdf"
+  },
+  {
+   "id": "d-print-dimetrodon",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Dimetrodon Coloring Page for Kids",
+   "description": "A free printable dimetrodon coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-dimetrodon.png",
+   "printable": "printables/d-print-dimetrodon.pdf"
+  },
+  {
+   "id": "h-print-sunflower",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Sunflower Field Horse Coloring Page for Kids",
+   "description": "A free printable sunflower field horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-sunflower.png",
+   "printable": "printables/h-print-sunflower.pdf"
+  },
+  {
+   "id": "h-findpip-cowboy",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Western Rider Horse Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the western rider horse page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-cowboy.png",
+   "printable": "printables/h-findpip-cowboy.pdf"
+  },
+  {
+   "id": "h-print-snow",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Winter Horse Coloring Page for Kids",
+   "description": "A free printable winter horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-snow.png",
+   "printable": "printables/h-print-snow.pdf"
   }
  ]
 }
