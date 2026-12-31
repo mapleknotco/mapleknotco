@@ -4,10 +4,9 @@
   "live": true,
   "live_since": "2026-12-15",
   "last_dp": {
-   "at": "2026-12-30T14:07:48+00:00",
+   "at": "2026-12-31T14:07:11+00:00",
    "http": 200,
-   "verified": null,
-   "blocked": "amazon_bot_check"
+   "verified": true
   }
  },
  "horses": {
@@ -15,27 +14,26 @@
   "live": true,
   "live_since": "2026-12-15",
   "last_dp": {
-   "at": "2026-12-30T14:07:48+00:00",
+   "at": "2026-12-31T14:07:11+00:00",
    "http": 200,
-   "verified": null,
-   "blocked": "amazon_bot_check"
+   "verified": true
   }
  },
  "trucks": {
   "last_dp": {
-   "at": "2026-12-30T14:07:48+00:00",
+   "at": "2026-12-31T14:07:11+00:00",
    "http": 200,
-   "verified": null,
-   "blocked": "amazon_bot_check"
+   "verified": true
   },
-  "asin": "B0HVPPMZS8"
+  "asin": "B0HVPPMZS8",
+  "live": true,
+  "live_since": "2026-12-31"
  },
  "dinos": {
   "last_dp": {
-   "at": "2026-12-30T14:07:48+00:00",
+   "at": "2026-12-31T14:07:11+00:00",
    "http": 200,
-   "verified": null,
-   "blocked": "amazon_bot_check"
+   "verified": true
   },
   "asin": "B0HVPSNC5Z",
   "live": true,

@@ -1003,6 +1003,66 @@
    "board": "Horse Coloring Pages",
    "image": "pins/h-print-snow.png",
    "printable": "printables/h-print-snow.pdf"
+  },
+  {
+   "id": "d-print-sabertooth",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Sabertooth Cat Coloring Page for Kids",
+   "description": "A free printable sabertooth coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-sabertooth.png",
+   "printable": "printables/d-print-sabertooth.pdf"
+  },
+  {
+   "id": "d-findpip-kite",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Dinosaur Kite Day Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the kite day page before coloring?",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-findpip-kite.png",
+   "printable": "printables/d-findpip-kite.pdf"
+  },
+  {
+   "id": "h-print-apple",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Horse Apple Treat Coloring Page for Kids",
+   "description": "A free printable horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-apple.png",
+   "printable": "printables/h-print-apple.pdf"
+  },
+  {
+   "id": "h-findpip-ribbon",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Horse Ribbon Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the ribbon page before coloring?",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-findpip-ribbon.png",
+   "printable": "printables/h-findpip-ribbon.pdf"
+  },
+  {
+   "id": "h-print-flowers",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Flower Meadow Horse Coloring Page for Kids",
+   "description": "A free printable horse and flowers coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Horse Coloring Pages",
+   "image": "pins/h-print-flowers.png",
+   "printable": "printables/h-print-flowers.pdf"
+  },
+  {
+   "id": "d-print-trexhug",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Dino Hug Coloring Page for Kids",
+   "description": "A free printable dinosaur hug coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "board": "Dinosaur Coloring Pages for Kids",
+   "image": "pins/d-print-trexhug.png",
+   "printable": "printables/d-print-trexhug.pdf"
   }
  ]
 }
