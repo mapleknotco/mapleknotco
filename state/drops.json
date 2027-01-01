@@ -310,5 +310,29 @@
  "d-print-trexhug": {
   "at": "2026-12-31T14:07:11+00:00",
   "added": true
+ },
+ "d-print-nest": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
+ },
+ "d-findpip-footprints": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
+ },
+ "d-print-fossil": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
+ },
+ "h-print-grooming": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
+ },
+ "h-findpip-drink": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
+ },
+ "h-print-wildfoal": {
+  "at": "2027-01-01T14:03:16+00:00",
+  "added": true
  }
 }
